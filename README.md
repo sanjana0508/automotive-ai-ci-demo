@@ -240,14 +240,6 @@ controller implementation.
 Python and Matplotlib generate plots from the CSV data
 produced during actual unit test execution.
 
-### Expected vs. Actual Time to Collision
-
-![TTC Response](docs/evidence/ttc_response.png)
-
-### Expected vs. Actual Braking Request
-
-![Brake Response](docs/evidence/brake_response.png)
-
 The nominal test demonstrates agreement between expected
 and actual controller behavior for the tested scenario.
 
