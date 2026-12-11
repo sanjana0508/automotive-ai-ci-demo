@@ -1,0 +1,7 @@
+time_s,distance_m,expected_ttc,actual_ttc,expected_brake,actual_brake
+0,60,6,6,0,0
+1,50,5,5,0,0
+2,40,4,4,0,0
+3,30,3,3,0,0
+4,20,2,2,1,1
+5,10,1,1,1,1
