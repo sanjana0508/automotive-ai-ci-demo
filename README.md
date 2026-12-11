@@ -35,7 +35,7 @@ Pull Request
 - Python 3.11
 - Matplotlib
 - REST API
-- OpenAI API
+- Anthropic Claude API
 - JSON Schema
 - GitHub Actions
 
@@ -88,9 +88,9 @@ Matplotlib generates:
 ## API Configuration
 
 Configure a repository Actions secret named:
-OPENAI_API_KEY
+ANTHROPIC_API_KEY
 Optionally configure a repository variable:
-OPENAI_MODEL
+ANTHROPIC_MODEL
 Never commit API credentials to source control.
 
 ## Quality Gates
